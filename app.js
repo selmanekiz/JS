@@ -171,3 +171,4 @@ zaten biliyordum
 
 // let sonuc = confirm("Silmek istediğinize emin misiniz?"); //tamam => true :::: iptal => false
 // alert(sonuc); 
+// if else  biliyorum
