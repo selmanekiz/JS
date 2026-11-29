@@ -172,3 +172,29 @@ zaten biliyordum
 // let sonuc = confirm("Silmek istediğinize emin misiniz?"); //tamam => true :::: iptal => false
 // alert(sonuc); 
 // if else  biliyorum
+
+var dizi = [];
+var i;
+var toplam=0;
+var biggest=0;
+for(i=0;i<5;i++){
+    dizi[i]= Number(prompt("sayı giriniz"));
+    toplam+=dizi[i];
+    if(dizi[i]>biggest)
+        biggest=dizi[i];
+}
+document.write(dizi);
+document.write("<br>" + toplam);
+document.write("<br>" + biggest);
+document.write("<br>" + dizi.sort((a, b) => a - b ));
+
+document.write("<br>");
+const sayilar = [40, 100, 1, 5, 25];
+
+// Küçükten büyüğe
+document.write(sayilar.sort((a, b) => a - b)); // [1, 5, 25, 40, 100]
+
+document.write("<br>");
+
+// Büyükten küçüğe
+document.write(sayilar.sort((a, b) => b - a)); // [100, 40, 25, 5, 1]
