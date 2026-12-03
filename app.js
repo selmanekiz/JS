@@ -173,28 +173,49 @@ zaten biliyordum
 // alert(sonuc); 
 // if else  biliyorum
 
-var dizi = [];
-var i;
-var toplam=0;
-var biggest=0;
-for(i=0;i<5;i++){
-    dizi[i]= Number(prompt("sayı giriniz"));
-    toplam+=dizi[i];
-    if(dizi[i]>biggest)
-        biggest=dizi[i];
-}
-document.write(dizi);
-document.write("<br>" + toplam);
-document.write("<br>" + biggest);
-document.write("<br>" + dizi.sort((a, b) => a - b ));
+// var dizi = [];
+// var i;
+// var toplam=0;
+// var biggest=0;
+// for(i=0;i<5;i++){
+//     dizi[i]= Number(prompt("sayı giriniz"));
+//     toplam+=dizi[i];
+//     if(dizi[i]>biggest)
+//         biggest=dizi[i];
+// }
+// document.write(dizi);
+// document.write("<br>" + toplam);
+// document.write("<br>" + biggest);
+// document.write("<br>" + dizi.sort((a, b) => a - b ));
 
-document.write("<br>");
-const sayilar = [40, 100, 1, 5, 25];
+// document.write("<br>");
+// const sayilar = [40, 100, 1, 5, 25];
 
-// Küçükten büyüğe
-document.write(sayilar.sort((a, b) => a - b)); // [1, 5, 25, 40, 100]
+// // Küçükten büyüğe
+// document.write(sayilar.sort((a, b) => a - b)); // [1, 5, 25, 40, 100]
 
-document.write("<br>");
+// document.write("<br>");
 
-// Büyükten küçüğe
-document.write(sayilar.sort((a, b) => b - a)); // [100, 40, 25, 5, 1]
+// // Büyükten küçüğe
+// document.write(sayilar.sort((a, b) => b - a)); // [100, 40, 25, 5, 1]
+
+
+// switch - case
+
+// var sayi= prompt("1-3 arası bir sayı giriniz")
+// switch(sayi){
+//     case "1" : // okunan değer string olduğu için tırnak şçerşsşnde 1 yazdık
+//         document.write("1 değerini girdiniz");
+//         break;
+
+//     case "2" :
+//         document.write("2 değerini girdiniz");
+//         break;
+
+//     case "3" :
+//         document.write("3 değerini girdiniz");
+//         break;
+    
+//     default :
+//         alert("lütfen 1-3 arası bir sayı giriniz");
+// }
