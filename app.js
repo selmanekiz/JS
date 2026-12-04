@@ -219,3 +219,20 @@ zaten biliyordum
 //     default :
 //         alert("lütfen 1-3 arası bir sayı giriniz");
 // }
+// dizi ile mükemmel sayılar
+
+// var sayilar = new Array(); // var sayilar= []
+// var elemanSayisi;
+// elemanSayisi = parseInt(prompt("Eleman sayısını giriniz:"));
+// for(var i=0; i< elemanSayisi;i++){
+//     var toplam=0;
+//     sayi = parseInt(prompt("sayı giriniz"));
+//     for(var j=1;j<sayi;j++){
+//         if(sayi % (sayi - j) == 0 )
+//             toplam += (sayi - j);
+//         if(toplam==sayi)
+//             sayilar[i] = sayi;
+//     }
+
+// }
+// document.write(sayilar);
